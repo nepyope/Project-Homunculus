@@ -5910,4 +5910,260 @@
         <child link="mcp_3__1_" />
         <limit effort="1" velocity="1" lower="-0.121578" upper="2.25207" />
     </joint>
+    <link name="magnet__dip_2">
+        <visual>
+            <origin xyz="0.0048341 -0.0006275 -0.0014177" rpy="-2.4733516 -0.0861410 -3.0330424" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet__dip_2" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="_dip_2" />
+        <child link="magnet__dip_2" />
+    </joint>
+    <link name="magnet__dip_2_1">
+        <visual>
+            <origin xyz="0.0048332 -0.0005704 -0.0014416" rpy="-2.5113345 -0.0600438 -3.0595285" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet__dip_2_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="_dip_2_1" />
+        <child link="magnet__dip_2_1" />
+    </joint>
+    <link name="magnet_index_dip_2">
+        <visual>
+            <origin xyz="0.0009456 -0.0014200 -0.0047904" rpy="-2.5798309 1.0688881 -1.6380732" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_index_dip_2" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="index_dip_2" />
+        <child link="magnet_index_dip_2" />
+    </joint>
+    <link name="magnet_index_dip_2_1">
+        <visual>
+            <origin xyz="0.0002976 -0.0037062 -0.0034688" rpy="1.0645756 0.0714036 0.2583569" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_index_dip_2_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="index_dip_2_1" />
+        <child link="magnet_index_dip_2_1" />
+    </joint>
+    <link name="magnet_index_dip_2_2">
+        <visual>
+            <origin xyz="0.0014909 -0.0022753 -0.0042961" rpy="-1.7516001 1.0471867 -1.5709850" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_index_dip_2_2" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="index_dip_2_2" />
+        <child link="magnet_index_dip_2_2" />
+    </joint>
+    <link name="magnet_index_pip_1">
+        <visual>
+            <origin xyz="0.0046047 0.0004346 0.0014364" rpy="-0.2623320 0.0132188 0.0478516" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_index_pip_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="index_pip_1" />
+        <child link="magnet_index_pip_1" />
+    </joint>
+    <link name="magnet_mcp_3">
+        <visual>
+            <origin xyz="-0.0010447 -0.0010824 0.0061264" rpy="-1.5707926 0.0000762 2.2976261" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_mcp_3" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="mcp_3" />
+        <child link="magnet_mcp_3" />
+    </joint>
+    <link name="magnet_mcp_3_2">
+        <visual>
+            <origin xyz="-0.0002513 -0.0014832 0.0061264" rpy="-1.5707926 0.0000765 2.8974001" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_mcp_3_2" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="mcp_3_2" />
+        <child link="magnet_mcp_3_2" />
+    </joint>
+    <link name="magnet_mcp_3_5">
+        <visual>
+            <origin xyz="-0.0007664 -0.0012945 0.0061264" rpy="-1.5707926 0.0000763 2.5307101" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_mcp_3_5" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="mcp_3_5" />
+        <child link="magnet_mcp_3_5" />
+    </joint>
+    <link name="magnet_mcp_3_7">
+        <visual>
+            <origin xyz="-0.0007694 -0.0012927 0.0061264" rpy="-1.5707926 0.0000760 2.5284202" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_mcp_3_7" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="mcp_3_7" />
+        <child link="magnet_mcp_3_7" />
+    </joint>
+    <link name="magnet_mcp_3__1_">
+        <visual>
+            <origin xyz="0.0014887 0.0001819 0.0060750" rpy="1.5707890 -0.2096118 1.6920644" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_mcp_3__1_" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="mcp_3__1_" />
+        <child link="magnet_mcp_3__1_" />
+    </joint>
+    <link name="magnet_middle_pip_1">
+        <visual>
+            <origin xyz="0.0045885 0.0004050 0.0014595" rpy="-0.2718629 0.0002878 -0.0002763" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_middle_pip_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="middle_pip_1" />
+        <child link="magnet_middle_pip_1" />
+    </joint>
+    <link name="magnet_pip_1">
+        <visual>
+            <origin xyz="0.0046544 0.0008446 0.0012012" rpy="-0.7439068 -0.1132133 -0.1225949" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_pip_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="pip_1" />
+        <child link="magnet_pip_1" />
+    </joint>
+    <link name="magnet_ring_pip_1">
+        <visual>
+            <origin xyz="0.0046210 0.0013000 0.0007767" rpy="-1.0289489 -0.1138842 -0.0686937" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_ring_pip_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="ring_pip_1" />
+        <child link="magnet_ring_pip_1" />
+    </joint>
+    <link name="magnet_thumb_pip_1">
+        <visual>
+            <origin xyz="-0.0049611 -0.0000852 0.0015030" rpy="-0.0051436 0.0248786 1.3662136" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_thumb_pip_1" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="thumb_pip_1" />
+        <child link="magnet_thumb_pip_1" />
+    </joint>
+    <link name="magnet_thumb_pip_4">
+        <visual>
+            <origin xyz="-0.0014314 -0.0025550 -0.0053185" rpy="1.7572752 -0.5113873 -1.9502965" />
+            <geometry>
+                <cylinder radius="0.00144" length="0.0029" />
+            </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_magnet_thumb_pip_4" type="fixed">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="thumb_pip_4" />
+        <child link="magnet_thumb_pip_4" />
+    </joint>
 </robot>
