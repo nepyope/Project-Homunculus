@@ -5992,7 +5992,7 @@
     </joint>
     <link name="magnet_index_pip_1">
         <visual>
-            <origin xyz="0.0046047 0.0004346 0.0014364" rpy="-0.2623320 0.0132188 0.0478516" />
+            <origin xyz="0.0046047 0.0002841 0.0014736" rpy="-0.1592711 0.0051421 0.0298116" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
@@ -6088,7 +6088,7 @@
     </joint>
     <link name="magnet_middle_pip_1">
         <visual>
-            <origin xyz="0.0045885 0.0004050 0.0014595" rpy="-0.2718629 0.0002878 -0.0002763" />
+            <origin xyz="0.0045885 0.0002818 0.0014883" rpy="-0.1882960 0.0003255 -0.0001717" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
@@ -6104,7 +6104,7 @@
     </joint>
     <link name="magnet_pip_1">
         <visual>
-            <origin xyz="0.0046544 0.0008446 0.0012012" rpy="-0.7439068 -0.1132133 -0.1225949" />
+            <origin xyz="0.0046544 0.0007333 0.0012722" rpy="-0.6557760 -0.0886923 -0.1151253" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
@@ -6120,7 +6120,7 @@
     </joint>
     <link name="magnet_ring_pip_1">
         <visual>
-            <origin xyz="0.0046210 0.0013000 0.0007767" rpy="-1.0289489 -0.1138842 -0.0686937" />
+            <origin xyz="0.0046211 0.0012366 0.0008741" rpy="-0.9526381 -0.0988459 -0.0704817" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
@@ -6136,7 +6136,7 @@
     </joint>
     <link name="magnet_thumb_pip_1">
         <visual>
-            <origin xyz="-0.0049611 0.0000852 -0.0015028" rpy="3.1386904 0.0252383 1.4550977" />
+            <origin xyz="-0.0049611 -0.0000405 -0.0015047" rpy="3.1314236 0.1084984 1.4768805" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
