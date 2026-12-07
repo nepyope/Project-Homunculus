@@ -5010,11 +5010,11 @@
     <link name="thumb_dip_1">
         <inertial>
             <mass value="1.16257e-06" />
-            <origin xyz="0.0100442 0.0102246 -0.00725583" rpy="0.000239756 -0.0166214 -0.0287646" />
+            <origin xyz="0.0047441 0.0121321 -0.0095924" rpy="-2.2910772 0.4175764 2.2664336" />
             <inertia ixx="1.43586e-10" ixy="-4.59561e-11" ixz="2.62923e-11" iyy="6.38269e-11" iyz="6.06841e-11" izz="1.32981e-10" />
         </inertial>
         <visual>
-            <origin xyz="0.00411498 -0.043294 0.0769535" rpy="0.000239756 -0.0166214 -0.0287646" />
+            <origin xyz="-0.06533 -0.0579946 -0.0223398" rpy="-2.2910772 0.4175764 2.2664336" />
             <geometry>
                 <mesh filename="package://glove_non_diametric/meshes/printed/DIP/thumb_dip_1.stl" scale="1 1 1" />
             </geometry>
