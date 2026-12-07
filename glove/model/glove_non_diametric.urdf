@@ -6136,7 +6136,7 @@
     </joint>
     <link name="magnet_thumb_pip_1">
         <visual>
-            <origin xyz="-0.0049611 -0.0000852 0.0015030" rpy="-0.0051436 0.0248786 1.3662136" />
+            <origin xyz="-0.0049611 0.0000852 -0.0015028" rpy="3.1386904 0.0252383 1.4550977" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
