@@ -28,13 +28,19 @@ sensors through a multiplexer and streams the readings over USB serial.
 ## Assembly
 
 - Left glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=left) · [print plate](print/left_hand.stl)
-- Right glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right) · [print plate](print/right_hand.stl)
+- Right glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right) · [print plate](print/right_hand.stl) (lower tray needs PCB clearance)
 
 <a href="https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html"><img src="assembly_preview.gif" width="100%" alt="Preview of the 3D assembly guide"></a>
 
 Both gloves use the same PCB, wiring and assembly sequence. For the right glove,
 [turn the populated PCB over](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right&step=3)
 so the components face the lower tray and the bare side faces up.
+
+**Before printing the right lower tray:** the current plate mirrors the left tray
+without adding clearance for the flipped board. In CAD, sockets P01–P12 sit
+inside the tray plastic, and the edges of P13 and P16 overlap it. The animation
+shows the intended board position; it cannot seat there with the stock tray.
+Use a clearance-corrected tray before fitting the PCB screws.
 
 Both guides are in one self-contained file. To use it offline, download
 [`assembly.html`](assembly.html), open it in your browser and choose the hand you're building.
