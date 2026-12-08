@@ -27,13 +27,17 @@ sensors through a multiplexer and streams the readings over USB serial.
 
 ## Assembly
 
-**[Open the 3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html)**
+- Left glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=left) · [print plate](print/left_hand.stl)
+- Right glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right) · [print plate](print/right_hand.stl)
 
 <a href="https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html"><img src="assembly_preview.gif" width="100%" alt="Preview of the 3D assembly guide"></a>
 
-[`assembly.html`](assembly.html) walks through building the glove step by step in
-3D, listing the parts each operation uses. It's a single self-contained file, so
-it also works offline: download it and open it in any browser.
+Both gloves use the same PCB, wiring and assembly sequence. For the right glove,
+[turn the populated PCB over](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right&step=3)
+so the components face the lower tray and the bare side faces up.
+
+Both guides are in one self-contained file. To use it offline, download
+[`assembly.html`](assembly.html), open it in your browser and choose the hand you're building.
 
 ### Using the glove with LeRobot
 
