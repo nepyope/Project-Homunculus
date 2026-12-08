@@ -5748,63 +5748,63 @@
         <axis xyz="-1 1.73304e-05 9.31969e-17" />
         <parent link="pip_2" />
         <child link="_dip_2_1" />
-        <limit effort="1" velocity="1" lower="-1.36847" upper="1.77312" />
+        <limit effort="1" velocity="1" lower="-0.523599" upper="1.012291" />
     </joint>
     <joint name="revolute_1_1" type="revolute">
         <origin xyz="-0.00339947 0.0430588 0.0431919" rpy="0.783867 -1.22357e-05 3.14159" />
         <axis xyz="-1 1.73304e-05 9.31969e-17" />
         <parent link="ring_pip_2" />
         <child link="_dip_2" />
-        <limit effort="1" velocity="1" lower="-1.40867" upper="1.73292" />
+        <limit effort="1" velocity="1" lower="-0.654498" upper="0.968658" />
     </joint>
     <joint name="revolute_1_2" type="revolute">
         <origin xyz="-9.94599e-05 0.0286071 0.036008" rpy="-1.04669 0.671373 1.57082" />
         <axis xyz="3.06008e-05 0.50042 0.865783" />
         <parent link="index_pip_2" />
         <child link="index_dip_2" />
-        <limit effort="1" velocity="1" lower="-2.4888" upper="0.652789" />
+        <limit effort="1" velocity="1" lower="-0.959931" upper="0.532325" />
     </joint>
     <joint name="revolute_1_3" type="revolute">
         <origin xyz="-9.92245e-05 0.0413888 0.0377051" rpy="-1.04668 0.831951 1.57082" />
         <axis xyz="3.06008e-05 0.50042 0.865783" />
         <parent link="middle_pip_2" />
         <child link="index_dip_2_2" />
-        <limit effort="1" velocity="1" lower="-1.71904" upper="1.42256" />
+        <limit effort="1" velocity="1" lower="-0.095993" upper="1.370083" />
     </joint>
     <joint name="revolute_1_4" type="revolute">
         <origin xyz="9.86669e-05 0.0452451 -0.00823541" rpy="-1.04667 0.430896 -1.57072" />
         <axis xyz="3.06008e-05 0.50042 0.865783" />
         <parent link="thumb_dip_2" />
         <child link="index_dip_2_1" />
-        <limit effort="1" velocity="1" lower="-2.51378" upper="0.627808" />
+        <limit effort="1" velocity="1" lower="-0.933751" upper="0.706858" />
     </joint>
     <joint name="revolute_2" type="revolute">
         <origin xyz="-0.00345189 0.0365021 -0.0362338" rpy="-0.660869 2.65729e-05 4.24468e-05" />
         <axis xyz="1 -1.84098e-05 -2.20479e-11" />
         <parent link="pip_1" />
         <child link="pip_2" />
-        <limit effort="1" velocity="1" lower="-1.12911" upper="1.83795" />
+        <limit effort="1" velocity="1" lower="-1.099557" upper="1.919862" />
     </joint>
     <joint name="revolute_2_1" type="revolute">
         <origin xyz="-5.23161e-05 0.0295704 -0.0526396" rpy="2.18549 8.7084e-06 1.86037e-05" />
         <axis xyz="-1 1.84098e-05 2.20479e-11" />
         <parent link="ring_pip_1" />
         <child link="ring_pip_2" />
-        <limit effort="1" velocity="1" lower="-2.35466" upper="0.612396" />
+        <limit effort="1" velocity="1" lower="-2.321288" upper="0.794125" />
     </joint>
     <joint name="revolute_2_2" type="revolute">
         <origin xyz="-5.13768e-05 0.0435028 -0.0132712" rpy="2.98224 2.87115e-08 2.15618e-06" />
         <axis xyz="-1 1.84098e-05 2.20479e-11" />
         <parent link="index_pip_1" />
         <child link="index_pip_2" />
-        <limit effort="1" velocity="1" lower="-2.24217" upper="0.72489" />
+        <limit effort="1" velocity="1" lower="-2.225295" upper="0.890118" />
     </joint>
     <joint name="revolute_2_3" type="revolute">
         <origin xyz="-5.14515e-05 0.0529238 -0.0163964" rpy="2.9533 9.91241e-08 2.84634e-06" />
         <axis xyz="-1 1.84098e-05 2.20479e-11" />
         <parent link="middle_pip_1" />
         <child link="middle_pip_2" />
-        <limit effort="1" velocity="1" lower="-2.40275" upper="0.564312" />
+        <limit effort="1" velocity="1" lower="-2.364921" upper="0.759218" />
     </joint>
     <joint name="revolute_2_4" type="revolute">
         <origin xyz="0.0167918 0.025616 -0.0187323" rpy="-0.644908 -1.04673 1.57075" />
@@ -5818,91 +5818,91 @@
         <axis xyz="-1 -6.85854e-08 2.3908e-05" />
         <parent link="mcp_3_5" />
         <child link="pip_1" />
-        <limit effort="1" velocity="1" lower="-0.660868" upper="2.48072" />
+        <limit effort="1" velocity="1" lower="-0.654498" upper="1.631883" />
     </joint>
     <joint name="revolute_3_1" type="revolute">
         <origin xyz="0.00313007 0.0144837 0.01145" rpy="-1.57367 -6.93889e-16 2.90853" />
         <axis xyz="-1 -6.85854e-08 2.3908e-05" />
         <parent link="mcp_3" />
         <child link="ring_pip_1" />
-        <limit effort="1" velocity="1" lower="-0.956105" upper="2.18549" />
+        <limit effort="1" velocity="1" lower="-1.064651" upper="1.24791" />
     </joint>
     <joint name="revolute_3_2" type="revolute">
         <origin xyz="-0.00559164 0.0137225 0.01145" rpy="-1.57367 -2.23155e-14 -2.77488" />
         <axis xyz="-1 -6.85854e-08 2.3908e-05" />
         <parent link="mcp_3_2" />
         <child link="index_pip_1" />
-        <limit effort="1" velocity="1" lower="-0.159353" upper="2.98224" />
+        <limit effort="1" velocity="1" lower="-0.15708" upper="2.076942" />
     </joint>
     <joint name="revolute_3_3" type="revolute">
         <origin xyz="-0.000266074 0.0148156 0.01145" rpy="-1.57367 1.97964e-14 3.13933" />
         <axis xyz="-1 -6.85854e-08 2.3908e-05" />
         <parent link="mcp_3_7" />
         <child link="middle_pip_1" />
-        <limit effort="1" velocity="1" lower="-0.188296" upper="2.9533" />
+        <limit effort="1" velocity="1" lower="-0.165806" upper="2.120575" />
     </joint>
     <joint name="revolute_3_4" type="revolute">
         <origin xyz="-1.39201e-07 0.00340276 0.00588738" rpy="0.63937 -0.512363 -1.80274" />
         <axis xyz="-2.04708e-05 0.500406 0.865791" />
         <parent link="thumb_pip_4" />
         <child link="thumb_dip_1" />
-        <limit effort="1" velocity="1" lower="-0.944164" upper="2.12762" />
+        <limit effort="1" velocity="1" lower="-2.338741" upper="0.549779" />
     </joint>
     <joint name="revolute_4" type="revolute">
         <origin xyz="0.0008 0.008151 -0.00055" rpy="1.03112e-17 -2.19246e-17 -0.416508" />
         <axis xyz="2.77556e-17 -4.50778e-21 1" />
         <parent link="mcp_2_3" />
         <child link="mcp_3_5" />
-        <limit effort="1" velocity="1" lower="-0.438703" upper="1.60333" />
+        <limit effort="1" velocity="1" lower="-0.139626" upper="0.724312" />
     </joint>
     <joint name="revolute_4_1" type="revolute">
         <origin xyz="-0.003 0.008151 -0.00055" rpy="1.32013e-17 -2.55939e-17 7.23904e-15" />
         <axis xyz="2.77556e-17 -4.50778e-21 1" />
         <parent link="mcp_2" />
         <child link="mcp_3" />
-        <limit effort="1" velocity="1" lower="-0.622128" upper="1.41991" />
+        <limit effort="1" velocity="1" lower="0.034907" upper="0.523599" />
     </joint>
     <joint name="revolute_4_2" type="revolute">
         <origin xyz="-0.003 0.008151 -0.01105" rpy="-4.88176e-17 -1.09599e-16 1.12636e-14" />
         <axis xyz="2.77556e-17 -4.50778e-21 1" />
         <parent link="mcp_2_1" />
         <child link="mcp_3_2" />
-        <limit effort="1" velocity="1" lower="-1.2219" upper="0.820134" />
+        <limit effort="1" velocity="1" lower="-0.549779" upper="0.1309" />
     </joint>
     <joint name="revolute_4_3" type="revolute">
         <origin xyz="-0.003 0.008151 0.00055" rpy="3.14159 1.23843e-16 -3.14159" />
         <axis xyz="2.77556e-17 -4.50778e-21 1" />
         <parent link="mcp_2_4" />
         <child link="mcp_3_7" />
-        <limit effort="1" velocity="1" lower="-0.852921" upper="1.18911" />
+        <limit effort="1" velocity="1" lower="-0.479966" upper="0.200713" />
     </joint>
     <joint name="revolute_4_4" type="revolute">
         <origin xyz="-9.98084e-05 -0.0658682 0.00352506" rpy="2.09491 -0.0534632 -1.57078" />
         <axis xyz="-2.04708e-05 0.500406 0.865791" />
         <parent link="thumb_pip_2" />
         <child link="thumb_pip_4" />
-        <limit effort="1" velocity="1" lower="-2.80025" upper="0.341343" />
+        <limit effort="1" velocity="1" lower="-1.239184" upper="0.410152" />
     </joint>
     <joint name="revolute_5" type="revolute">
         <origin xyz="5.10639e-05 0.0554052 0.000175389" rpy="-1.46182 1.16708e-06 3.14158" />
         <axis xyz="-1 1.20371e-35 4.64671e-06" />
         <parent link="thumb_pip_1" />
         <child link="thumb_pip_2" />
-        <limit effort="1" velocity="1" lower="-1.58935" upper="1.3428" />
+        <limit effort="1" velocity="1" lower="-1.701696" upper="1.500983" />
     </joint>
     <joint name="revolute_6" type="revolute">
         <origin xyz="-0.00209453 0.0146693 0.01145" rpy="0.00286871 -2.39081e-05 0.121578" />
         <axis xyz="1 -6.85854e-08 -2.3908e-05" />
         <parent link="mcp_3__1_" />
         <child link="thumb_pip_1" />
-        <limit effort="1" velocity="1" lower="-1.42692" upper="1.71467" />
+        <limit effort="1" velocity="1" lower="-1.466077" upper="0.994838" />
     </joint>
     <joint name="revolute_7" type="revolute">
         <origin xyz="-0.003 0.008151 0.01105" rpy="-3.14159 1.01456e-14 -1.5708" />
         <axis xyz="2.77556e-17 -4.50778e-21 1" />
         <parent link="mcp_2_2" />
         <child link="mcp_3__1_" />
-        <limit effort="1" velocity="1" lower="-0.121578" upper="2.25207" />
+        <limit effort="1" velocity="1" lower="-0.061087" upper="0.767945" />
     </joint>
     <link name="magnet__dip_2">
         <visual>
