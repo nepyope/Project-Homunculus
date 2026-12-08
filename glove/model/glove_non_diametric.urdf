@@ -5910,6 +5910,9 @@
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
         </visual>
     </link>
     <joint name="fastened_magnet__dip_2" type="fixed">
@@ -5923,6 +5926,9 @@
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
+            <material name="magnet_red">
+                <color rgba="0.78 0.18 0.18 1" />
+            </material>
         </visual>
     </link>
     <joint name="fastened_magnet__dip_2_1" type="fixed">
