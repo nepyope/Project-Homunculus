@@ -36,10 +36,15 @@ Both gloves use the same PCB, wiring and assembly sequence. For the right glove,
 [turn the populated PCB over](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right&step=3)
 so the components face the lower tray and the bare side faces up.
 
-Both print plates include the recessed lower tray. If you already printed the
-older right tray without clearance for the flipped board, reprint just the
-[right lower tray](print/right_lower_tray.stl). The PCB mounting position and
-the other printed parts are unchanged.
+On either hand, **connect the twelve finger leads (P01–P12) before installing
+the upper frame or finger hinges**. With the tray open, lower each plug beside
+its socket, then slide it straight in. Label the free ends for their fingers.
+The four thumb plugs (P13–P16) remain accessible from the side later.
+
+Both print plates include the recessed lower tray with intact finger pivots.
+If you printed the older right tray with no PCB recesses, or an interim tray
+with long plug slots cut into the hinge mounts, replace only the lower tray
+for that hand. The PCB mounting position and other printed parts are unchanged.
 
 Both guides are in one self-contained file. To use it offline, download
 [`assembly.html`](assembly.html), open it in your browser and choose the hand you're building.
@@ -49,7 +54,8 @@ After editing printable meshes under `glove/model/`, run
 NumPy and SciPy). This rebuilds both plates and individual trays and embeds the
 same printed parts in the offline guide. Use `--check` to verify without writing.
 For changes to the controller bay, [`check_tray_fit.py`](print/check_tray_fit.py)
-checks the populated PCB and all 16 JST plug approaches in both orientations.
+checks the populated PCB against the tray, each plug path against the hardware
+installed at that step, and the seated plugs against the completed assembly.
 
 ### Using the glove with LeRobot
 

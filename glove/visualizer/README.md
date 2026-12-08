@@ -25,8 +25,8 @@ plus those four; nothing here imports from LeRobot.
 | --- | --- |
 | `view_glove.py` | The viewer: URDF parser, forward kinematics, meshcat scene, sliders |
 | `check_urdf.py` | Structural validator: link/joint tree, DOF count, mesh existence, optional MuJoCo compile |
-| `../model/glove_non_diametric.urdf` | **The working model.** 129 links, 128 joints, 23 revolute DOF |
-| `../model/meshes/printed/` | The 3D-printed parts, split per joint like [`../print/individual_stls/`](../print/individual_stls/): `MCP/`, `PIP/`, `DIP/`, `palm/` |
+| `../model/glove_non_diametric.urdf` | **The working model.** 23 revolute DOF |
+| [`../model/meshes/printed/`](../model/meshes/printed/) | Source parts in model coordinates (`MCP/`, `PIP/`, `DIP/`, `palm/`). For bed-oriented STL plates and replacement trays in millimetres, use [`../print/`](../print/). |
 | `../model/meshes/hardware/` | M2 screws and nuts |
 | `../model/meshes/electronics/` | PCB, ESP32 module, connectors and passives |
 | `onshape/config.json` | onshape-to-robot config — document ID and assembly name, i.e. how to re-export |
