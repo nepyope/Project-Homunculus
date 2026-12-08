@@ -4,6 +4,8 @@
 Takes every printed part the URDF uses (meshes/printed/, one copy per instance),
 lays each on the face with the most bed contact, and packs them onto one plate.
 The URDF is a left hand; the right plate is its mirror image.
+Also exports the two lower trays on their own (millimetres, bed-oriented)
+so an existing build can be updated without reprinting the entire plate.
 
     python make_plates.py
     python make_plates.py --gap 4
@@ -99,6 +101,7 @@ def pack(parts: list[tuple[np.ndarray, np.ndarray]], width: float, gap: float, c
     nx = int(np.ceil(width / cell))
     occ = np.zeros((2000, nx), bool)
     placed = []
+    used_height = 0
     for variants in sorted(parts, key=lambda v: -np.prod(v[0].reshape(-1, 3).max(0)[:2])):
         best = None
         for t in variants:
@@ -106,7 +109,9 @@ def pack(parts: list[tuple[np.ndarray, np.ndarray]], width: float, gap: float, c
             gw, gh = int(np.ceil((w + gap) / cell)), int(np.ceil((h + gap) / cell))
             if gw > nx:
                 continue
-            cs = np.pad(occ, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
+            # Every position at used_height is clear. No higher candidate can
+            # beat that row in this bottom-left packer's ordering.
+            cs = np.pad(occ[:used_height + gh], ((1, 0), (1, 0))).cumsum(0).cumsum(1)
             hits = cs[gh:, gw:] - cs[:-gh, gw:] - cs[gh:, :-gw] + cs[:-gh, :-gw]
             ys, xs = np.nonzero(hits == 0)
             if not len(ys):
@@ -119,6 +124,7 @@ def pack(parts: list[tuple[np.ndarray, np.ndarray]], width: float, gap: float, c
             return None
         _, gx, gy, t, gw, gh = best
         occ[gy : gy + gh, gx : gx + gw] = True
+        used_height = max(used_height, gy + gh)
         placed.append(t + [gx * cell, gy * cell, 0])
     return np.concatenate(placed)
 
@@ -143,6 +149,11 @@ def main() -> int:
 
     save_stl(os.path.join(args.out, "left_hand.stl"), plate, b"homunculus left hand")
     save_stl(os.path.join(args.out, "right_hand.stl"), (plate * [-1, 1, 1])[:, [0, 2, 1]], b"homunculus right hand")
+    tray = next((t for m, t in flat.items() if os.path.basename(m) == "bottom_base.stl"), None)
+    if tray is not None:
+        save_stl(os.path.join(args.out, "left_lower_tray.stl"), tray, b"homunculus left lower tray")
+        right_tray = to_origin((tray * [-1, 1, 1])[:, [0, 2, 1]])
+        save_stl(os.path.join(args.out, "right_lower_tray.stl"), right_tray, b"homunculus right lower tray")
     w, h = np.ptp(plate[:, :, :2].reshape(-1, 2), 0)
     print(f"{len(meshes)} parts per hand, plate {w:.1f} x {h:.1f} x {hi[2] - lo[2]:.1f} mm -> {args.out}")
     return 0

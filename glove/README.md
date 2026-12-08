@@ -19,7 +19,7 @@ sensors through a multiplexer and streams the readings over USB serial.
 | --- | --- |
 | [`firmware.ino`](firmware.ino) | ESP32-C3 firmware: steps the mux through all 16 channels, reads each sensor on the ADC and prints the values over serial at 115200 baud |
 | [`homunculus_pcb/`](homunculus_pcb/) | The sensor board: KiCad project, fab-ready gerbers, BOM and pick-and-place file (see [below](#homunculus_pcb)) |
-| [`print/`](print/) | Print plates `left_hand.stl` / `right_hand.stl`: all 47 printed parts per hand, laid flat, about 200 × 204 mm. `make_plates.py` rebuilds them from `model/` |
+| [`print/`](print/) | Print plates `left_hand.stl` / `right_hand.stl`: all 47 printed parts per hand, laid flat, about 200 × 204 mm. Also includes each hand's lower tray as a separate printable STL (mm). |
 | [`model/`](model/) | URDF of the glove (`glove_non_diametric.urdf`, 23 revolute DOF) plus the STL meshes it references, in `meshes/printed/` (per joint: MCP, PIP, DIP, palm), `meshes/hardware/` and `meshes/electronics/` |
 | [`visualizer/`](visualizer/) | Interactive viewer for `model/` (meshcat 3D view + one slider per joint) and a URDF validator for Onshape re-exports |
 | [`BOM.md`](BOM.md) | Bill of materials: boards, power, screws, bearings |
@@ -27,8 +27,8 @@ sensors through a multiplexer and streams the readings over USB serial.
 
 ## Assembly
 
-- Left glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=left) · [print plate](print/left_hand.stl)
-- Right glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right) · [print plate](print/right_hand.stl) (lower tray needs PCB clearance)
+- Left glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=left) · [print plate](print/left_hand.stl) · [lower tray only](print/left_lower_tray.stl)
+- Right glove: [3D assembly guide](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right) · [print plate](print/right_hand.stl) · [lower tray only](print/right_lower_tray.stl)
 
 <a href="https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html"><img src="assembly_preview.gif" width="100%" alt="Preview of the 3D assembly guide"></a>
 
@@ -36,14 +36,20 @@ Both gloves use the same PCB, wiring and assembly sequence. For the right glove,
 [turn the populated PCB over](https://raw.githack.com/nepyope/Project-Homunculus/main/glove/assembly.html?hand=right&step=3)
 so the components face the lower tray and the bare side faces up.
 
-**Before printing the right lower tray:** the current plate mirrors the left tray
-without adding clearance for the flipped board. In CAD, sockets P01–P12 sit
-inside the tray plastic, and the edges of P13 and P16 overlap it. The animation
-shows the intended board position; it cannot seat there with the stock tray.
-Use a clearance-corrected tray before fitting the PCB screws.
+Both print plates include the recessed lower tray. If you already printed the
+older right tray without clearance for the flipped board, reprint just the
+[right lower tray](print/right_lower_tray.stl). The PCB mounting position and
+the other printed parts are unchanged.
 
 Both guides are in one self-contained file. To use it offline, download
 [`assembly.html`](assembly.html), open it in your browser and choose the hand you're building.
+
+After editing printable meshes under `glove/model/`, run
+`python glove/print/sync_print_assets.py` from the repository root (requires
+NumPy and SciPy). This rebuilds both plates and individual trays and embeds the
+same printed parts in the offline guide. Use `--check` to verify without writing.
+For changes to the controller bay, [`check_tray_fit.py`](print/check_tray_fit.py)
+checks the populated PCB and all 16 JST plug approaches in both orientations.
 
 ### Using the glove with LeRobot
 
