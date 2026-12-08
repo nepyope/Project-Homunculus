@@ -5912,7 +5912,7 @@
     </joint>
     <link name="magnet__dip_2">
         <visual>
-            <origin xyz="-0.0048580 -0.0006083 -0.0013742" rpy="3.1415519 0.3563281 1.5707963" />
+            <origin xyz="-0.0048580 0.0014974 -0.0001273" rpy="3.1415519 -1.4255522 1.5707963" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
@@ -5928,7 +5928,7 @@
     </joint>
     <link name="magnet__dip_2_1">
         <visual>
-            <origin xyz="-0.0048589 -0.0005529 -0.0013974" rpy="3.1415513 0.3161281 1.5707963" />
+            <origin xyz="-0.0048589 0.0014911 -0.0001871" rpy="3.1415513 -1.3853522 1.5707963" />
             <geometry>
                 <cylinder radius="0.00144" length="0.0029" />
             </geometry>
